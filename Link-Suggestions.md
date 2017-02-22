@@ -3,4 +3,7 @@
 * ETS License Request Form
 
 ## Remove
-_None at the moment, but this will change._
+* Photography Blog
+* Popular Photography
+* PC World
+* MSN
