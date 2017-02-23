@@ -25,7 +25,7 @@
 **Course Capture**
 * Mediasite request form
 * Relay request form
-* Camtasia request form
+* Camtasia request form (ETS)
 
 **Helpful SDSU Links**
 * Web portal password reset
