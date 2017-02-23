@@ -3,7 +3,4 @@
 * ETS License Request Form
 
 ## Remove
-* Photography Blog
-* Popular Photography
-* PC World
-* MSN
+_None at the moment_
